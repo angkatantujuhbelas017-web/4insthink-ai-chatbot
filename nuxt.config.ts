@@ -5,6 +5,7 @@ export default defineNuxtConfig({
     '@nuxt/ui',
     '@nuxtjs/mdc',
     '@nuxthub/core',
+    '@sidebase/nuxt-auth',
     'nuxt-auth-utils',
     'nuxt-charts'
   ],
